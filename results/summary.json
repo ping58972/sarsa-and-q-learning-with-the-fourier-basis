@@ -1,0 +1,95 @@
+{
+  "environment": "MountainCar-v0",
+  "versions": {
+    "python": "3.13.7",
+    "gymnasium": "1.2.3",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.8"
+  },
+  "config": {
+    "episodes": 240,
+    "trials": 16,
+    "eval_episodes": 32,
+    "training_horizon": 400,
+    "order": 4,
+    "alpha": 0.01,
+    "epsilon": 0.05,
+    "gamma": 0.99,
+    "seed": 2026
+  },
+  "training_seeds": [
+    479243620,
+    777531807,
+    188892308,
+    3026267445,
+    1826584539,
+    3242416260,
+    549321307,
+    1991021000,
+    2239359085,
+    824216103,
+    3155228902,
+    1362582531,
+    1418819381,
+    2424235385,
+    1434791811,
+    1647628144
+  ],
+  "evaluation_seeds": [
+    454024514,
+    3002612623,
+    2507518362,
+    470996354,
+    613220,
+    3582023830,
+    4232475497,
+    3132321139,
+    1088762984,
+    3952066872,
+    3536334247,
+    894812517,
+    1153361171,
+    3928975480,
+    1983491990,
+    2365768034,
+    2824391317,
+    962849428,
+    866586184,
+    3855980293,
+    973825510,
+    2920987021,
+    926237466,
+    4208007121,
+    433219807,
+    2767266246,
+    2554273872,
+    88647736,
+    3440270115,
+    755662045,
+    2810640681,
+    2029138258
+  ],
+  "random": {
+    "episodes": 32,
+    "mean_return": -200.0,
+    "goal_rate": 0.0
+  },
+  "agents": {
+    "sarsa": {
+      "evaluation_episodes": 512,
+      "greedy_mean_return": -143.998046875,
+      "greedy_sd_across_policy_means": 13.027420322816562,
+      "goal_rate": 0.9296875,
+      "mean_training_return_first_20": -313.3125,
+      "mean_training_return_last_20": -156.178125
+    },
+    "q-learning": {
+      "evaluation_episodes": 512,
+      "greedy_mean_return": -146.921875,
+      "greedy_sd_across_policy_means": 11.434292369542922,
+      "goal_rate": 0.92578125,
+      "mean_training_return_first_20": -311.85,
+      "mean_training_return_last_20": -152.553125
+    }
+  }
+}
